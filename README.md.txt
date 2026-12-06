@@ -72,4 +72,19 @@ Replace `YOUR_SERVER_NAME` with your SQL Server instance name.
 
 ## Author
 
+
+## Screenshots
+
+### Customer List
+![Customer List](Screenshots/customerlist.png)
+
+### Add Customer
+![Add Customer](Screenshots/customer-managment.png)
+
+### Edit Customer
+![Edit Customer](Screenshots/edit-customer.png)
+
+### searchCustomer
+!search Customer](Screenshots/search-customer.png)
+
 Developed as a practical web application project using C# and ASP.NET MVC.
