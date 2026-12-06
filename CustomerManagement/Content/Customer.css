@@ -1,0 +1,316 @@
+﻿
+* {
+    box-sizing: border-box;
+}
+
+body {
+    direction: rtl;
+    text-align: right;
+    font-family: Tahoma, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.header {
+    background-color: #172554;
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+    .header h1 {
+        margin: 0;
+        font-size: 25px;
+    }
+
+.content {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+    .content h2 {
+        margin-top: 0;
+        color: #172554;
+    }
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+    .table-header h2 {
+        margin: 0;
+    }
+
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-add {
+    background-color: #2563eb;
+    color: white;
+}
+
+    .btn-add:hover {
+        background-color: #1d4ed8;
+    }
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: right;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+th {
+    background-color: #f1f5f9;
+    color: #334155;
+}
+
+tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.active {
+    background-color: #dcfce7;
+    color: #15803d;
+}
+
+.btn-edit {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.btn-delete {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+.inactive {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.customer-form {
+    background-color: #f8fafc;
+    padding: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+    .customer-form[hidden] {
+        display: none;
+    }
+
+    .customer-form h3 {
+        color: #172554;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #334155;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-family: inherit;
+        font-size: 14px;
+        direction: rtl;
+    }
+
+    .form-group textarea {
+        resize: vertical;
+        min-height: 80px;
+    }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.form-message {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    display: none;
+}
+
+    .form-message.success {
+        display: block;
+        background-color: #d4edda;
+        color: #155724;
+    }
+
+    .form-message.error {
+        display: block;
+        background-color: #f8d7da;
+        color: #721c24;
+    }
+
+
+
+.btn-edit {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+    .btn-edit:hover {
+        background-color: #1d4ed8;
+    }
+
+
+
+
+.btn-delete {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+    .btn-delete:hover {
+        background-color: #b91c1c;
+    }
+
+.search-container {
+    margin-bottom: 20px;
+}
+
+    .search-container input {
+        width: 100%;
+        max-width: 400px;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 14px;
+        outline: none;
+    }
+
+        .search-container input:focus {
+            border-color: #2563eb;
+        }
+
+
+
+/* بخش جست‌وجو و مرتب‌سازی */
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+    /* کادر جست‌وجو */
+    .search-container input {
+        flex: 1;
+        min-width: 220px;
+        max-width: 420px;
+        height: 46px;
+        padding: 0 16px;
+        border: 1px solid #dce1e8;
+        border-radius: 10px;
+        background: #fff;
+        font-size: 14px;
+        color: #333;
+        outline: none;
+        transition: all 0.3s ease;
+        box-sizing: border-box;
+    }
+
+    /* انتخاب مرتب‌سازی */
+    .search-container select {
+        height: 46px;
+        min-width: 190px;
+        padding: 0 14px;
+        border: 1px solid #dce1e8;
+        border-radius: 10px;
+        background-color: #fff;
+        color: #333;
+        font-size: 14px;
+        cursor: pointer;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+
+        /* حالت فوکوس */
+        .search-container input:focus,
+        .search-container select:focus {
+            border-color: #172554;
+            box-shadow: 0 0 0 3px rgba(23, 37, 84, 0.10);
+        }
+
+        /* ظاهر هنگام رفتن موس */
+        .search-container select:hover {
+            border-color: #172554;
+        }
+
+/* نمایش بهتر در موبایل */
+@media (max-width: 600px) {
+    .search-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+        .search-container input,
+        .search-container select {
+            width: 100%;
+            max-width: 100%;
+        }
+}
